@@ -11,3 +11,5 @@ O instalador ainda não tem um certificado da Microsoft, por isso o Windows pode
 Depois de instalado, o aplicativo avisa quando sai uma versão nova e se atualiza quando você pedir. Cada atualização é assinada, e ele recusa qualquer arquivo que não tenha a assinatura certa.
 
 Aqui ficam só os instaladores prontos. O código não é aberto.
+
+Veja também a [política de privacidade](PRIVACIDADE.md) e os [termos de uso](TERMOS.md).
