@@ -1,6 +1,6 @@
-# MariDiskSpace
+# Mari Disk Space
 
-O MariDiskSpace mostra para onde foi o espaço dos seus discos no Windows. Ele desenha tudo num mapa em que cada bloco tem o tamanho do arquivo e ajuda você a limpar com calma, mandando para a Lixeira o que não faz mais falta.
+O Mari Disk Space mostra para onde foi o espaço dos seus discos no Windows. Ele desenha tudo num mapa em que cada bloco tem o tamanho do arquivo e ajuda você a limpar com calma, mandando para a Lixeira o que não faz mais falta.
 
 ## Como instalar
 
