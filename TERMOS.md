@@ -1,8 +1,8 @@
-# Termos de uso do MariDiskSpace
+# Termos de uso do Mari Disk Space
 
 Texto em vigor desde 28 de dezembro de 2026.
 
-Ao usar o MariDiskSpace, você concorda com o que está escrito aqui.
+Ao usar o Mari Disk Space, você concorda com o que está escrito aqui.
 
 ## O que você pode fazer
 
@@ -10,13 +10,13 @@ O programa é gratuito. Você pode instalar e usar em quantos computadores quise
 
 ## O que continua reservado
 
-O MariDiskSpace não é um programa de código aberto. O programa, o nome, o desenho das telas e o código pertencem a quem o desenvolve, e todos os direitos que não estão neste texto ficam reservados. Sem uma autorização por escrito, você não pode vender, alugar, modificar ou redistribuir o programa, nem publicar uma cópia dele como se fosse sua. Também não pode tentar obter o código, a não ser quando a lei permitir isso mesmo sem autorização.
+O Mari Disk Space não é um programa de código aberto. O programa, o nome, o desenho das telas e o código pertencem a quem o desenvolve, e todos os direitos que não estão neste texto ficam reservados. Sem uma autorização por escrito, você não pode vender, alugar, modificar ou redistribuir o programa, nem publicar uma cópia dele como se fosse sua. Também não pode tentar obter o código, a não ser quando a lei permitir isso mesmo sem autorização.
 
 O programa aproveita peças feitas por outras pessoas, que têm as próprias licenças. Você encontra todas em Licenças de terceiros, e nada aqui diminui os direitos que elas dão a você.
 
 ## Cuidados ao apagar e mover
 
-O MariDiskSpace ajuda a decidir, mas a decisão é sua. Confira a lista antes de confirmar, porque apagar de vez não tem volta e esvaziar a Lixeira também não. Antes de uma limpeza grande ou de mudar pastas de disco, vale ter uma cópia do que é importante.
+O Mari Disk Space ajuda a decidir, mas a decisão é sua. Confira a lista antes de confirmar, porque apagar de vez não tem volta e esvaziar a Lixeira também não. Antes de uma limpeza grande ou de mudar pastas de disco, vale ter uma cópia do que é importante.
 
 ## O agente de IA
 
