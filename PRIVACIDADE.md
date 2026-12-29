@@ -1,8 +1,8 @@
-# Privacidade no MariDiskSpace
+# Privacidade no Mari Disk Space
 
 Texto em vigor desde 28 de dezembro de 2026.
 
-O MariDiskSpace trabalha no seu computador. Quem o desenvolve não recebe os seus arquivos, não sabe quais pastas você analisou, não mede como você usa o programa e não mostra anúncios. Também não é preciso criar conta.
+O Mari Disk Space trabalha no seu computador. Quem o desenvolve não recebe os seus arquivos, não sabe quais pastas você analisou, não mede como você usa o programa e não mostra anúncios. Também não é preciso criar conta.
 
 ## O que ele lê
 
@@ -10,7 +10,7 @@ Para desenhar o mapa, o programa lê nomes de pastas e arquivos, tamanhos, datas
 
 ## O que ele guarda
 
-O programa guarda no seu computador as suas preferências, as pastas favoritas e as recentes, o histórico de tamanho das pastas analisadas, um índice que faz a próxima análise ser mais rápida, as regras de limpeza que você criar e as anotações que permitem desfazer mudanças. Você pode apagar os índices e as pastas recentes nas Configurações. Se instalou pela Microsoft Store, ao desinstalar o Windows apaga também o que o programa guardou. Se instalou pelo nosso instalador, o que sobrar fica na pasta MariDiskSpace, dentro de AppData, em Local, e você pode apagar quando quiser.
+O programa guarda no seu computador as suas preferências, as pastas favoritas e as recentes, o histórico de tamanho das pastas analisadas, um índice que faz a próxima análise ser mais rápida, as regras de limpeza que você criar e as anotações que permitem desfazer mudanças. Você pode apagar os índices e as pastas recentes nas Configurações. Se instalou pela Microsoft Store, ao desinstalar o Windows apaga também o que o programa guardou. Se instalou pelo nosso instalador, o que sobrar fica na pasta Mari Disk Space, dentro de AppData, em Local, e você pode apagar quando quiser.
 
 ## O que sai do seu computador
 
@@ -18,7 +18,7 @@ A versão que vem do nosso instalador pergunta ao GitHub, uma vez por dia, se h�
 
 ## O agente de IA, que é opcional
 
-O agente vem desligado e só funciona se você ligar e colocar a sua própria chave de um provedor, que pode ser Anthropic, OpenAI, Google ou DeepSeek. Nesse caso, a sua conversa e o que o agente consultar para responder vão direto do seu computador para o provedor que você escolheu. O que ele consulta são nomes de pastas, arquivos e programas, com tamanhos, datas e caminhos, e um caminho pode conter o seu nome de usuário. O conteúdo dos arquivos não é enviado. Nada disso passa por quem desenvolve o MariDiskSpace.
+O agente vem desligado e só funciona se você ligar e colocar a sua própria chave de um provedor, que pode ser Anthropic, OpenAI, Google ou DeepSeek. Nesse caso, a sua conversa e o que o agente consultar para responder vão direto do seu computador para o provedor que você escolheu. O que ele consulta são nomes de pastas, arquivos e programas, com tamanhos, datas e caminhos, e um caminho pode conter o seu nome de usuário. O conteúdo dos arquivos não é enviado. Nada disso passa por quem desenvolve o Mari Disk Space.
 
 A chave fica no cofre de credenciais do Windows e é enviada só ao provedor dela. Você pode apagar a chave, esconder pastas do agente ou desligar tudo nas Configurações. O que o provedor faz com o que recebe segue as regras dele, que valem a leitura antes de ligar o agente.
 
